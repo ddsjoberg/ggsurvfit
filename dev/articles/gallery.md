@@ -48,7 +48,8 @@ gg_styled <-
 gg_default + gg_styled
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-2-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](gallery_files/figure-html/unnamed-chunk-2-1.png)
 
 In addition to using additional {ggplot2} functions, it is helpful to
 understand which underlying functions are used to create the figures.
@@ -68,7 +69,8 @@ survfit2(Surv(time, status) ~ 1, data = df_colon) %>%
   scale_ggsurvfit()
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-3-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](gallery_files/figure-html/unnamed-chunk-3-1.png)
 
 ## Risk Tables
 
@@ -83,7 +85,8 @@ survfit2(Surv(time, status) ~ surg, data = df_colon) %>%
   scale_ggsurvfit()
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-4-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](gallery_files/figure-html/unnamed-chunk-4-1.png)
 
 You can also group the risk table by the statistics rather than the
 stratum. Let’s also add additional time points where the statistics are
@@ -100,7 +103,8 @@ ggrisktable <-
 ggrisktable
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-5-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](gallery_files/figure-html/unnamed-chunk-5-1.png)
 
 Use
 [`add_risktable_strata_symbol()`](http://www.danieldsjoberg.com/ggsurvfit/dev/reference/add_risktable_strata_symbol.md)
@@ -114,7 +118,8 @@ ggrisktable +
   add_risktable_strata_symbol(symbol = "\U25CF", size = 10)
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-6-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](gallery_files/figure-html/unnamed-chunk-6-1.png)
 
 You can further customize the risk table using themes and the
 `add_risktable(...)` arguments. For example, use the following code to
@@ -137,7 +142,8 @@ survfit2(Surv(time, status) ~ surg, data = df_colon) %>%
   scale_ggsurvfit()
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-7-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](gallery_files/figure-html/unnamed-chunk-7-1.png)
 
 You can also use [glue](https://glue.tidyverse.org/)-like syntax to
 place multiple statistics on the same row of the risk table.
@@ -150,7 +156,8 @@ survfit2(Surv(time, status) ~ sex, data = df_lung) %>%
   scale_ggsurvfit()
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-8-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](gallery_files/figure-html/unnamed-chunk-8-1.png)
 
 ## Quantiles and Censor Markings
 
@@ -174,7 +181,8 @@ survfit2(Surv(time, status) ~ surg, data = df_colon) %>%
   scale_ggsurvfit()
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-9-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](gallery_files/figure-html/unnamed-chunk-9-1.png)
 
 ## Side-by-Side
 
@@ -258,7 +266,8 @@ p1 + p2 +
   theme(legend.position = "bottom")
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-15-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](gallery_files/figure-html/unnamed-chunk-15-1.png)
 
 ## Scales
 
@@ -291,7 +300,8 @@ survfit2(Surv(time, status) ~ surg, data = df_colon) %>%
   scale_ggsurvfit(x_scales = list(breaks = 0:9))
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-16-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](gallery_files/figure-html/unnamed-chunk-16-1.png)
 
 ## Transformations
 
@@ -309,7 +319,8 @@ p <-
 p
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-17-1.png)
+![Plot illustrating 'Risk' created with the 'ggsurvfit' R
+package.](gallery_files/figure-html/unnamed-chunk-17-1.png)
 
 ## Saving Plots
 
@@ -322,7 +333,7 @@ and width of a the image, and more.
 
 path_to_image <- file.path(tempdir(), "image.png")
 path_to_image
-#> [1] "/tmp/RtmpSC0DQP/image.png"
+#> [1] "/tmp/RtmpfObL4t/image.png"
 
 ggsave(file = path_to_image, plot = p)
 #> Saving 7.29 x 4.51 in image
@@ -350,7 +361,8 @@ survfit2(Surv(time, status) ~ rx, data = df_colon) %>%
   ggeasy::easy_x_axis_title_size(size = 15)
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-19-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](gallery_files/figure-html/unnamed-chunk-19-1.png)
 
 ## Faceting
 
@@ -376,7 +388,8 @@ survfit2(Surv(time, status) ~ surg, data = df_colon) %>%
   labs(title = "PFS by Duration between Surgery and Treatment")
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-20-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](gallery_files/figure-html/unnamed-chunk-20-1.png)
 
 ## Grey-scale Figures
 
@@ -393,7 +406,8 @@ survfit2(Surv(time, status) ~ surg, data = df_colon) %>%
   labs(title = "Grey Scale")
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-21-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](gallery_files/figure-html/unnamed-chunk-21-1.png)
 
 ## KMunicate
 
@@ -418,7 +432,8 @@ survfit2(Surv(time, status) ~ surg, data = df_colon) %>%
   theme(legend.position="inside", legend.position.inside = c(0.85, 0.85))
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-22-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](gallery_files/figure-html/unnamed-chunk-22-1.png)
 
 ## Combining Multiple Survival Endpoints
 
@@ -449,7 +464,8 @@ survfit2(Surv_CNSR(AVAL, CNSR) ~ PARAM, data = stacked_adtte) %>%
   scale_ggsurvfit()
 ```
 
-![](gallery_files/figure-html/combine-endpoints-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](gallery_files/figure-html/combine-endpoints-1.png)
 
 ## Swap Line Type & Color Aesthetics
 
@@ -476,7 +492,8 @@ tidycmprsk::cuminc(Surv(ttdeath, death_cr) ~ 1, tidycmprsk::trial) %>%
   add_risktable()
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-23-1.png)
+![Plot illustrating 'Cumulative Incidence' created with the 'ggsurvfit'
+R package.](gallery_files/figure-html/unnamed-chunk-23-1.png)
 
 ## Check Proportional Hazards
 
@@ -492,7 +509,9 @@ survfit2(Surv(time, status) ~ sex, data = df_lung) %>%
   scale_x_continuous(transform = "log")
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-25-1.png)
+![Plot illustrating 'Log Minus Log Survival' created with the
+'ggsurvfit' R
+package.](gallery_files/figure-html/unnamed-chunk-25-1.png)
 
 ## Adjusted Cox Models
 
@@ -513,4 +532,5 @@ coxph(Surv(time, status) ~ age + strata(surg), data = df_colon) %>%
   scale_y_continuous(limits = c(0, 1))
 ```
 
-![](gallery_files/figure-html/unnamed-chunk-26-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](gallery_files/figure-html/unnamed-chunk-26-1.png)

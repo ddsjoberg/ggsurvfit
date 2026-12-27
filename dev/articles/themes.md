@@ -36,7 +36,8 @@ gg_theme_default2 <-
 gg_theme_default1 + gg_theme_default2
 ```
 
-![](themes_files/figure-html/unnamed-chunk-2-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](themes_files/figure-html/unnamed-chunk-2-1.png)
 
 As you can see, either method of passing the theme results in an
 identical figure. You can easily apply any user-created theme or any
@@ -50,7 +51,8 @@ survfit2(Surv(time, status) ~ surg, data = df_colon) %>%
   labs(title = "Custom Plot Theme")
 ```
 
-![](themes_files/figure-html/unnamed-chunk-3-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](themes_files/figure-html/unnamed-chunk-3-1.png)
 
 ### Risk Table Themes
 
@@ -73,7 +75,8 @@ survfit2(Surv(time, status) ~ surg, data = df_colon) %>%
   )
 ```
 
-![](themes_files/figure-html/unnamed-chunk-4-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](themes_files/figure-html/unnamed-chunk-4-1.png)
 
 A typical theme appropriate for a risk table plot will remove grid lines
 and provide a clean area to display the numbers at risk. In the risk
@@ -92,7 +95,8 @@ survfit2(Surv(time, status) ~ surg, data = df_colon) %>%
   )
 ```
 
-![](themes_files/figure-html/unnamed-chunk-5-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](themes_files/figure-html/unnamed-chunk-5-1.png)
 
 It’s possible to replace the stratum levels with a symbol, which is
 particularly helpful when you have long group labels.
@@ -105,7 +109,8 @@ survfit2(Surv(time, status) ~ surg, data = df_colon) %>%
   add_risktable_strata_symbol()
 ```
 
-![](themes_files/figure-html/unnamed-chunk-6-1.png)
+![Plot illustrating 'Survival Probability' created with the 'ggsurvfit'
+R package.](themes_files/figure-html/unnamed-chunk-6-1.png)
 
 When customizing the risk table themes and using
 [`add_risktable_strata_symbol()`](http://www.danieldsjoberg.com/ggsurvfit/dev/reference/add_risktable_strata_symbol.md),
